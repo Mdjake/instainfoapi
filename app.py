@@ -116,10 +116,10 @@ class handler(BaseHTTPRequestHandler):
                     }
                 },
                 "credits": {
-                    "dev": "Paras (Aotpy)",
-                    "contact": "https://t.me/abbas_devs",
-                    "channel": "https://t.me/abkidz",
-                    "portfolio": "https://aboutabbas.netlify.app"
+                    "dev": "",
+                    "contact": "",
+                    "channel": "",
+                    "portfolio": ""
                 }
             }
             self.wfile.write(json.dumps(response, indent=2).encode())
