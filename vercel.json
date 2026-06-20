@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "api/ig.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/ig(.*)",
+      "dest": "/api/ig.py"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/api/ig.py"
+    }
+  ]
+}
